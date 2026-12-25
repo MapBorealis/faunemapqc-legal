@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — FauneMapQC</title>
+  <style>
+    :root {
+      --bg: #111612;
+      --card: #18201a;
+      --border: #2c3d30;
+      --text: #e8f0ea;
+      --muted: #a6b8aa;
+      --accent: #4caf50;
+      --highlight-bg: #1c2d20;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      color: #ffffff;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .summary-box {
+      background-color: var(--highlight-bg);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+    .summary-box strong {
+      color: #81c784;
+    }
+    section {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      color: #a5d6a7;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: #81c784;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Politique de confidentialité — FauneMapQC</h1>
+      <div class="meta">
+        Éditeur : <strong>MapBorealis</strong> (Québec, Canada) &bull; Dernière mise à jour : 25 décembre 2026
+      </div>
+    </header>
+
+    <div class="summary-box">
+      <strong>En résumé :</strong> FauneMapQC ne nécessite aucun compte, n'affiche aucune publicité et n'intègre aucun traceur de pistage. <strong>Vos photos prises sur le terrain, vos marqueurs, vos emplacements de caméras, vos tracés GPS et vos territoires ne sont jamais collectés :</strong> ils restent enregistrés uniquement dans la mémoire de votre cellulaire.
+    </div>
+
+    <section>
+      <h2>1. Données enregistrées localement sur votre cellulaire</h2>
+      <p>
+        FauneMapQC fonctionne selon une architecture 100 % locale. Les données que vous créez dans l'application restent strictement sur votre appareil :
+      </p>
+      <ul>
+        <li>Vos photos terrain associées à vos observations ;</li>
+        <li>Vos marqueurs (affûts, caméras de surveillance, indices fauniques, notes) ;</li>
+        <li>Vos tracés GPS et vos zones ou territoires délimités ;</li>
+        <li>Votre profil d'usage, vos réglages cartographiques et votre éventuel identifiant Copernicus personnel.</li>
+      </ul>
+      <p>
+        MapBorealis ne dispose d'aucun serveur stockant vos données personnelles et n'a aucun accès à vos photos ni à vos secteurs de chasse ou d'observation. Si vous désinstallez l'application ou effacez ses données sur votre téléphone, ces informations locales sont définitivement supprimées.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Permissions demandées par l'application</h2>
+      <ul>
+        <li>
+          <strong>Localisation (GPS en cours d'utilisation uniquement) :</strong> utilisée pour afficher votre position sur la carte, guider la boussole vers vos repères, enregistrer un tracé volontaire et demander la météo locale. L'application n'accède jamais à votre position en arrière-plan et ne conserve aucun historique de déplacement sur un serveur.
+        </li>
+        <li>
+          <strong>Appareil photo et photos sélectionnées :</strong> utilisés uniquement lorsque vous choisissez de prendre ou d'ajouter une photo à un marqueur. Aucune photo n'est envoyée sur Internet et l'application n'accède pas au microphone.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Services externes et requêtes réseau</h2>
+      <p>
+        Lorsque votre appareil est connecté à Internet (en dehors du mode 100 % hors-ligne), l'application contacte directement des services publics ou techniques pour charger les cartes et la météo :
+      </p>
+      <ul>
+        <li><strong>Environnement et Changement climatique Canada (MSC GeoMet) :</strong> reçoit temporairement les coordonnées du secteur consulté afin de renvoyer les conditions météo et alertes officielles.</li>
+        <li><strong>Gouvernement du Québec (MSP / MRNF), Ressources naturelles Canada (RNCan) et OpenFreeMap :</strong> fournissent les fonds de carte en ligne (orthophotos, topographie, relief et toponymie).</li>
+        <li><strong>Cloudflare R2 :</strong> héberge les packs de cartes régionales hors-ligne que vous choisissez de télécharger.</li>
+        <li><strong>Copernicus Data Space Ecosystem (CDSE) :</strong> contacté uniquement si vous saisissez volontairement votre propre clé personnelle (Instance ID) dans les réglages.</li>
+      </ul>
+      <p>
+        Comme toute connexion Internet standard, ces services reçoivent les informations techniques nécessaires à l'acheminement des données (telles que votre adresse IP). Aucune information permettant de vous identifier nominativement n'est transmise par FauneMapQC.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Publicité, partage et vente de données</h2>
+      <p>
+        FauneMapQC ne vend, ne loue et ne partage aucune donnée utilisateur. L'application n'intègre aucune régie publicitaire ni aucun SDK de suivi comportemental.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Vos droits et conformité à la Loi 25 (Québec)</h2>
+      <p>
+        Conformément à la Loi sur la protection des renseignements personnels dans le secteur privé du Québec (Loi 25), vous disposez de droits d'accès, de rectification et de suppression de vos renseignements. Comme FauneMapQC ne collecte et ne conserve aucune donnée personnelle sur des serveurs externes, vous exercez directement ce contrôle depuis votre appareil en modifiant ou en supprimant vos contenus à tout moment.
+      </p>
+      <p>
+        <strong>Responsable de la protection des renseignements personnels :</strong><br>
+        MapBorealis — Courriel : <a href="mailto:faunemapqc@protonmail.com">faunemapqc@protonmail.com</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Modifications de cette politique</h2>
+      <p>
+        Si des fonctionnalités futures (par exemple des achats intégrés via Google Play) modifient la gestion des données, cette page sera mise à jour avec une nouvelle date d'entrée en vigueur avant la publication de la mise à jour de l'application.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 MapBorealis — FauneMapQC. Tous droits réservés.
+    </footer>
+  </div>
+</body>
+</html>
